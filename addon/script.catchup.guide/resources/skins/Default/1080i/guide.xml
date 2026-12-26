@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <coordinates><left>0</left><top>0</top></coordinates>
+  <controls>
+    <control type="image">
+      <left>0</left><top>0</top><width>1920</width><height>1080</height>
+      <texture>white.png</texture><colordiffuse>FF0B1016</colordiffuse>
+    </control>
+    <control type="videowindow">
+      <left>1367</left><top>0</top><width>553</width><height>311</height>
+      <visible>Player.HasVideo</visible>
+    </control>
+  </controls>
+</window>

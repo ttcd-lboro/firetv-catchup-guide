@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <defaultcontrol always="true">50</defaultcontrol>
+  <coordinates><left>0</left><top>0</top></coordinates>
+  <controls>
+    <control type="image">
+      <left>0</left><top>0</top><width>1920</width><height>1080</height>
+      <texture>white.png</texture><colordiffuse>FF0B1016</colordiffuse>
+    </control>
+    <control type="label">
+      <left>60</left><top>36</top><width>1000</width><height>70</height>
+      <font>font37</font><textcolor>FFF2F5F7</textcolor><aligny>center</aligny>
+      <label>$INFO[Window.Property(heading)]</label>
+    </control>
+    <control type="label">
+      <left>1120</left><top>36</top><width>740</width><height>70</height>
+      <font>font12</font><textcolor>FF39B5E0</textcolor><align>right</align><aligny>center</aligny>
+      <label>OK to choose, Back to return</label>
+    </control>
+    <control type="list" id="50">
+      <left>60</left><top>130</top><width>1000</width><height>900</height>
+      <onup>50</onup><ondown>50</ondown><onleft>50</onleft><onright>50</onright>
+      <orientation>vertical</orientation><scrolltime>150</scrolltime>
+      <itemlayout width="1000" height="150">
+        <control type="image">
+          <left>0</left><top>0</top><width>1000</width><height>142</height>
+          <texture>white.png</texture><colordiffuse>FF1F2A36</colordiffuse>
+        </control>
+        <control type="image">
+          <left>8</left><top>8</top><width>224</width><height>126</height>
+          <aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <left>256</left><top>20</top><width>724</width><height>50</height>
+          <font>font13</font><textcolor>FFF2F5F7</textcolor><aligny>center</aligny>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <left>256</left><top>74</top><width>724</width><height>46</height>
+          <font>font12</font><textcolor>FF8FA0B0</textcolor><aligny>center</aligny>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </itemlayout>
+      <focusedlayout width="1000" height="150">
+        <control type="image">
+          <left>0</left><top>0</top><width>1000</width><height>142</height>
+          <texture>white.png</texture><colordiffuse>FFF2F5F7</colordiffuse>
+        </control>
+        <control type="image">
+          <left>8</left><top>8</top><width>224</width><height>126</height>
+          <aspectratio>scale</aspectratio><texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <left>256</left><top>20</top><width>724</width><height>50</height>
+          <font>font13</font><textcolor>FF0B1016</textcolor><aligny>center</aligny>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <left>256</left><top>74</top><width>724</width><height>46</height>
+          <font>font12</font><textcolor>FF2C4159</textcolor><aligny>center</aligny>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </focusedlayout>
+    </control>
+    <control type="image">
+      <left>1120</left><top>130</top><width>740</width><height>416</height>
+      <aspectratio>keep</aspectratio><texture background="true">$INFO[Container(50).ListItem.Art(thumb)]</texture>
+    </control>
+    <control type="label">
+      <left>1120</left><top>566</top><width>740</width><height>50</height>
+      <font>font13</font><textcolor>FFF2F5F7</textcolor><aligny>center</aligny>
+      <label>$INFO[Container(50).ListItem.Label]</label>
+    </control>
+    <control type="label">
+      <left>1120</left><top>618</top><width>740</width><height>46</height>
+      <font>font12</font><textcolor>FF39B5E0</textcolor><aligny>center</aligny>
+      <label>$INFO[Container(50).ListItem.Property(when)]</label>
+    </control>
+    <control type="textbox">
+      <left>1120</left><top>680</top><width>740</width><height>204</height>
+      <font>font12</font><textcolor>FF8FA0B0</textcolor>
+      <label>$INFO[Container(50).ListItem.Property(about)]</label>
+      <autoscroll delay="4000" time="2500" repeat="6000">true</autoscroll>
+    </control>
+  </controls>
+</window>

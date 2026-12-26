@@ -1,0 +1,11 @@
+services:
+  catchup-guide:
+    build: .
+    container_name: catchup-guide
+    restart: unless-stopped
+    network_mode: host        # lets it reach a TVHeadend on this machine; see the README for Docker Desktop
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/data

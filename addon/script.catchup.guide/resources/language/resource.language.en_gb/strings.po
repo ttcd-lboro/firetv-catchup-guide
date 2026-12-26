@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Guide server address"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Open the guide when Kodi starts"
+msgstr ""
+
+msgctxt "#32004"
+msgid "Close Kodi when leaving the guide"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Channels to show"
+msgstr ""
+
+msgctxt "#32006"
+msgid "All channels"
+msgstr ""
+
+msgctxt "#32007"
+msgid "HD if available"
+msgstr ""
+
+msgctxt "#32008"
+msgid "HD channels only"
+msgstr ""
+
+msgctxt "#32009"
+msgid "When a channel is also in HD"
+msgstr ""
+
+msgctxt "#32010"
+msgid "Ask me"
+msgstr ""
+
+msgctxt "#32011"
+msgid "Always use HD"
+msgstr ""
+
+msgctxt "#32012"
+msgid "Never use HD"
+msgstr ""

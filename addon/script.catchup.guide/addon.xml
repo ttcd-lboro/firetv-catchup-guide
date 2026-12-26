@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="script.catchup.guide" name="Catch-up Guide" version="1.12.0" provider-name="Catch-up Guide">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">One TV guide that scrolls back a week as well as forward</summary>
+    <description lang="en_GB">A UK Freeview guide you can scroll backwards. Programmes you missed open in BBC iPlayer, ITVX, Channel 4 or 5, in their own Fire TV apps. Live TV and recording can use TVHeadend, if you have it. Needs the Catch-up Guide server. Unofficial: not connected with Freeview or any broadcaster.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <assets><icon>resources/icon.png</icon></assets>
+  </extension>
+</addon>
